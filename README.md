@@ -17,6 +17,7 @@
 | `week08_assistant_v1/` | W8 | 阶段项目一：把 W2 提示词 + W6 双引擎 + W7 知识库拼成 `assistant_v1.py`（`use_rag` 开关）+ README 四段式 + 三问三答证据 |
 | `week09_工具调用/` | W9 | 手写工具调用循环：`get_time` / `calc` / `hsk_level` 三工具 + 3 条调用轨迹 |
 | `week10_MCP/` | W10 | 自定义 MCP 服务端（`hsk_level` / `list_by_level` / `count_by_level`）+ 最小客户端 + `mcp_practice.md` |
+| `week11_智能体/` | W11 | Plan-then-Execute 四步备课 + 注入实验记录 + M1 会话协议定稿 |
 | `data/` | — | 学科语料：生词表、课文《愚公移山》、等级标准节选 |
 | `weekpath.py` | — | 跨周模块导入 / 数据路径 / `.env` 加载的统一入口 |
 | `setup_check.py` | — | 提交前自检：检查目录结构、依赖、密钥是否误入版本库 |
@@ -59,6 +60,9 @@ python week09_工具调用/tool_agent.py "帮我算一下 35*24 等于多少"
 # W10：MCP（先安装 mcp[cli]；服务端挂起后另开终端跑客户端）
 python week10_MCP/hsk_mcp_server.py
 python week10_MCP/demo_week10_mcp_client.py
+
+# W11：Plan-then-Execute 四步备课（云端）
+python week11_智能体/planner_agent.py --cloud
 ```
 
 ## 依赖
